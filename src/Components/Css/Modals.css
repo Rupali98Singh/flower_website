@@ -524,5 +524,45 @@
 @media (max-width: 768px) {
   .qv-grid {
     grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .quick-view-modal {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .qv-image-box {
+    max-height: 260px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .qv-info h3 {
+    font-size: 18px;
+  }
+
+  .qv-price-row strong {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .drawer-header,
+  .drawer-body,
+  .drawer-footer {
+    padding: 14px 16px;
+  }
+
+  .modal-card-custom {
+    padding: 22px 18px;
+  }
+
+  .qv-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .qty-stepper.large {
+    justify-content: center;
   }
 }

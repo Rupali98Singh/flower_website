@@ -49,3 +49,23 @@
   font-weight: 600;
   color: var(--brand-wine);
 }
+
+@media (max-width: 576px) {
+  .gift-cart-outer {
+    border-radius: 90px 90px 14px 14px;
+    padding: 8px 8px 7px;
+  }
+
+  .gift-cart-image {
+    border-radius: 82px 82px 10px 10px;
+  }
+
+  .gift-cart-text {
+    padding: 7px 6px;
+    margin-top: 7px;
+  }
+
+  .gift-cart-text p {
+    font-size: 12.5px;
+  }
+}

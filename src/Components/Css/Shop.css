@@ -157,6 +157,41 @@
 
 @media (max-width: 576px) {
   .shop-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .page-hero-banner {
+    padding: 28px 0;
+  }
+
+  .page-hero-banner p {
+    font-size: 13px;
+  }
+
+  .shop-controls-right {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filter-select-wrap,
+  .sort-select {
+    width: 100%;
+  }
+
+  .category-filter-pills button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .shop-products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-controls-right {
     grid-template-columns: 1fr;
   }
 }

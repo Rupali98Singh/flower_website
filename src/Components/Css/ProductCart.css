@@ -213,3 +213,72 @@
   background: var(--brand-wine);
   color: #ffffff;
 }
+
+@media (max-width: 576px) {
+  .product-cart-outer {
+    border-radius: 12px;
+  }
+
+  .product-badge {
+    font-size: 9.5px;
+    padding: 3px 8px;
+    top: 7px;
+    left: 7px;
+  }
+
+  .wishlist-btn {
+    width: 28px;
+    height: 28px;
+    top: 7px;
+    right: 7px;
+  }
+
+  .quick-view-pill {
+    display: none;
+  }
+
+  .product-cart-text {
+    padding: 10px 10px 11px;
+    gap: 5px;
+  }
+
+  .product-card-title {
+    font-size: 12.5px;
+    min-height: 34px;
+  }
+
+  .price-current {
+    font-size: 14.5px;
+  }
+
+  .price-old {
+    font-size: 11.5px;
+  }
+
+  .price-off {
+    font-size: 10px;
+    padding: 1px 5px;
+  }
+
+  .delivery-line {
+    font-size: 11px;
+  }
+
+  .card-bottom-row {
+    padding-top: 6px;
+    gap: 4px;
+  }
+
+  .rating-pill {
+    font-size: 11px;
+  }
+
+  .rating-pill small {
+    display: none;
+  }
+
+  .add-cart-btn {
+    font-size: 11.5px;
+    padding: 5px 10px;
+  }
+}

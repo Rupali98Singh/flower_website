@@ -206,6 +206,37 @@
 @media (max-width: 576px) {
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 24px;
+    padding: 34px 0 28px;
+  }
+
+  .footer-newsletter-bar {
+    padding: 22px 0;
+  }
+
+  .footer-newsletter-inner h3 {
+    font-size: 17px;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    border-radius: 14px;
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .newsletter-form input,
+  .newsletter-form button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-bottom-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .payment-badges {
+    justify-content: center;
   }
 }

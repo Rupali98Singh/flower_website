@@ -54,3 +54,21 @@
   font-size: 11.5px;
   color: var(--text-muted);
 }
+
+@media (max-width: 576px) {
+  .category-card-outer {
+    border-radius: 12px;
+  }
+
+  .category-card-text {
+    padding: 8px 6px 10px;
+  }
+
+  .category-card-text p {
+    font-size: 13px;
+  }
+
+  .category-card-text small {
+    display: none;
+  }
+}

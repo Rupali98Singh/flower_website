@@ -127,7 +127,23 @@
 }
 
 @media (max-width: 576px) {
-  .stats-grid,
+  .about-story-section {
+    padding: 32px 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 16px 10px;
+  }
+
+  .stat-card strong {
+    font-size: 22px;
+  }
+
   .pillars-grid {
     grid-template-columns: 1fr;
   }
