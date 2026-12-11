@@ -138,7 +138,8 @@
 
 .search-outer {
   flex: 1;
-  max-width: 470px;
+  max-width: 460px;
+  margin: 0 auto;
   height: 44px;
   display: flex;
   align-items: center;
@@ -196,7 +197,9 @@
 .header-btns {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-left: auto;
   flex-shrink: 0;
 }
 
@@ -211,10 +214,15 @@
   gap: 3px;
   color: var(--text-dark);
   cursor: pointer;
-  padding: 6px 10px;
+  padding: 6px 8px;
+  min-width: 62px;
   transition: color 0.2s ease, background-color 0.2s ease;
   white-space: nowrap;
   flex-shrink: 0;
+}
+
+.header-action-btn:last-child {
+  padding-right: 4px;
 }
 
 .header-action-btn:hover {
@@ -368,11 +376,14 @@
   }
 
   .header-btns {
-    gap: 2px;
+    gap: 4px;
+    margin-left: auto;
+    justify-content: flex-end;
   }
 
   .header-action-btn {
-    padding: 4px 6px;
+    padding: 4px 5px;
+    min-width: 46px;
     gap: 2px;
   }
 
