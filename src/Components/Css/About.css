@@ -1,0 +1,134 @@
+.about-story-section {
+  padding: 54px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image-frame {
+  border-radius: 22px;
+  overflow: hidden;
+  background: var(--brand-blush);
+  box-shadow: var(--shadow-md);
+}
+
+.about-image-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-text-col h2 {
+  font-size: clamp(24px, 2.8vw, 34px);
+  font-weight: 700;
+  color: var(--brand-wine);
+  margin: 0 0 16px;
+}
+
+.about-text-col p {
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: var(--text-body);
+  margin-bottom: 14px;
+}
+
+.about-cta-row {
+  display: flex;
+  gap: 14px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.about-stats-band {
+  background: var(--brand-blush-soft);
+  padding: 36px 0;
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 16px;
+  text-align: center;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--brand-wine);
+}
+
+.stat-card span {
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.about-pillars-section {
+  padding: 50px 0 0;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.pillar-card {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 16px;
+  padding: 24px 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.pillar-icon {
+  font-size: 28px;
+  color: var(--brand-wine);
+  margin-bottom: 12px;
+}
+
+.pillar-card h4 {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--brand-wine);
+  margin-bottom: 8px;
+}
+
+.pillar-card p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-body);
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid,
+  .pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .stats-grid,
+  .pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}

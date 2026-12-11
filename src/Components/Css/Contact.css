@@ -1,0 +1,165 @@
+.contact-section {
+  padding: 48px 0 10px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-info-panel {
+  background: var(--brand-blush-soft);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.contact-info-panel h3 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--brand-wine);
+  margin-bottom: 10px;
+}
+
+.contact-info-panel p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--text-body);
+  margin-bottom: 24px;
+}
+
+.contact-detail-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-detail-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #ffffff;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border-light);
+}
+
+.c-icon {
+  font-size: 20px;
+  color: var(--brand-wine);
+  flex-shrink: 0;
+}
+
+.contact-detail-item h5 {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--brand-wine);
+  margin: 0 0 2px;
+}
+
+.contact-detail-item span {
+  font-size: 13px;
+  color: var(--text-body);
+}
+
+.contact-form-panel {
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+}
+
+.topic-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.topic-tabs button {
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+  color: var(--text-body);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.topic-tabs button.active {
+  background: var(--brand-wine);
+  border-color: var(--brand-wine);
+  color: #ffffff;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--brand-wine);
+  margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  border: 1px solid #d9bec7;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: var(--brand-wine);
+}
+
+.contact-success-box {
+  text-align: center;
+  padding: 36px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact-success-box h4 {
+  color: var(--brand-wine);
+  font-weight: 700;
+  margin: 0;
+}
+
+.contact-success-box p {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}

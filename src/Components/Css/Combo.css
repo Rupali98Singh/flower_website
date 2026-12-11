@@ -1,0 +1,26 @@
+.combo-card-outer{
+    height: 300px;
+    width: 200px;
+    border-radius: 10px;
+    border: 1px solid;
+    box-shadow: 0px 0px 10px 10px gray;
+    display: flex;
+    
+
+}
+.combo-card-image{
+    height: 80%;
+    width: 100%;
+}
+.combo-card-image>img{
+    height: 100%;
+    border-radius: 10px 10px 0px 0px;
+    width: 100%;
+}
+.combo-card-text{
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: red; */
+}
