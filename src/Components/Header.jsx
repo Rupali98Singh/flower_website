@@ -125,8 +125,12 @@ const Header = () => {
               className="header-action-btn"
               onClick={() => setIsLoginOpen(true)}
             >
-              <IoMdPerson size={22} />
-              <span>{user ? user.name.split(' ')[0] : 'Login/Signup'}</span>
+              <span className="icon-badge-wrap">
+                <IoMdPerson size={22} />
+              </span>
+              <span className="header-action-label">
+                {user ? user.name.split(' ')[0] : 'Login/Signup'}
+              </span>
             </button>
 
             <button
@@ -140,7 +144,7 @@ const Header = () => {
                   <span className="header-count-badge">{wishlist.length}</span>
                 )}
               </span>
-              <span>Wishlist</span>
+              <span className="header-action-label">Wishlist</span>
             </button>
 
             <button
@@ -149,10 +153,10 @@ const Header = () => {
               onClick={() => setIsCartOpen(true)}
             >
               <span className="icon-badge-wrap">
-                <FaCartPlus size={21} />
+                <FaCartPlus size={20} />
                 <span className="header-count-badge">{cartCount}</span>
               </span>
-              <span>Cart</span>
+              <span className="header-action-label">Cart</span>
             </button>
           </div>
         </div>

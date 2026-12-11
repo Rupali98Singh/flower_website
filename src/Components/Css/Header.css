@@ -74,11 +74,16 @@
 
 .mobile-menu-toggle {
   display: none;
-  background: transparent;
-  border: none;
+  background: var(--brand-blush-soft);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
   color: var(--brand-wine);
   cursor: pointer;
-  padding: 4px;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .logo {
@@ -191,34 +196,42 @@
 .header-btns {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 10px;
+  flex-shrink: 0;
 }
 
 .header-action-btn {
   background: transparent;
   border: none;
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2px;
+  gap: 3px;
   color: var(--text-dark);
   cursor: pointer;
-  padding: 4px 6px;
-  transition: color 0.2s ease;
+  padding: 6px 10px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .header-action-btn:hover {
   color: var(--brand-wine);
+  background: var(--brand-blush-soft);
 }
 
-.header-action-btn span {
+.header-action-label {
   font-size: 11.5px;
   font-weight: 600;
+  line-height: 1.1;
 }
 
 .icon-badge-wrap {
   position: relative;
+  width: 28px;
+  height: 26px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -226,19 +239,21 @@
 
 .header-count-badge {
   position: absolute;
-  top: -7px;
-  right: -10px;
+  top: -5px;
+  right: -7px;
   background-color: var(--brand-wine);
-  color: #ffffff !important;
-  font-size: 10px !important;
+  color: #ffffff;
+  font-size: 10px;
   font-weight: 700;
-  min-width: 18px;
-  height: 18px;
+  min-width: 19px;
+  height: 19px;
   border-radius: 999px;
+  border: 2px solid #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 0 5px;
+  padding: 0 4px;
+  line-height: 1;
 }
 
 .header-bottom-menu {
@@ -349,19 +364,33 @@
 
 @media (max-width: 576px) {
   .logo img {
-    height: 40px;
+    height: 38px;
   }
 
   .header-btns {
-    gap: 8px;
+    gap: 2px;
   }
 
   .header-action-btn {
-    padding: 2px 4px;
+    padding: 4px 6px;
+    gap: 2px;
   }
 
-  .header-action-btn span {
+  .icon-badge-wrap {
+    width: 24px;
+    height: 24px;
+  }
+
+  .header-action-label {
     font-size: 10px;
+  }
+
+  .header-count-badge {
+    min-width: 17px;
+    height: 17px;
+    font-size: 9px;
+    top: -4px;
+    right: -6px;
   }
 
   .city-selector-box {
