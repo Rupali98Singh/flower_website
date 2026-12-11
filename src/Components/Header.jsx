@@ -129,7 +129,14 @@ const Header = () => {
                 <IoMdPerson size={22} />
               </span>
               <span className="header-action-label">
-                {user ? user.name.split(' ')[0] : 'Login/Signup'}
+                {user ? (
+                  user.name.split(' ')[0]
+                ) : (
+                  <>
+                    <span className="login-text-full">Login/Signup</span>
+                    <span className="login-text-short">Login</span>
+                  </>
+                )}
               </span>
             </button>
 
